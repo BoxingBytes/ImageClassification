@@ -1,0 +1,4 @@
+data/*
+experiments/*
+sample_data/*
+**/__pycache__/**
