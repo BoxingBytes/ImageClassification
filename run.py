@@ -27,7 +27,7 @@ def parse_args():
     p = argparse.ArgumentParser(description="ViT vs Kernel-ViT benchmark (GPU-ready)")
     p.add_argument("--dataset", default="cifar10", choices=list(DATASETS))
     p.add_argument("--data-root", default="./data")
-    p.add_argument("--train-subset", type=int, default=50_000, help="-1 for full split")
+    p.add_argument("--train-subset", type=int, default=1_000, help="-1 for full split")
     p.add_argument("--test-subset", type=int, default=-1, help="-1 for full split")
     p.add_argument("--epochs", type=int, default=50)
     p.add_argument("--batch-size", type=int, default=100)

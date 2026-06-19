@@ -190,7 +190,7 @@ class KernelTransformerBlock(nn.Module):
 
     def __init__(self, embed_dim, num_heads, dropout, num_tokens):
         super().__init__()
-        self.MHA = KernelMultiHeadAttention(embed_dim, num_heads, dropout)
+        self.MHA = MultiHeadSelfAttention(embed_dim, num_heads, dropout)
         self.kernel_ffn = KernelFFN(
             input_dim=embed_dim, hidden_dim=4 * embed_dim,
             output_dim=embed_dim, num_tokens=num_tokens,
